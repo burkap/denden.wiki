@@ -1,3 +1,10 @@
+---
+**NOTE**
+
+PDF version of this documentation can be found [here](https://github.com/burkap/denden/blob/main/docs/denden.pdf).
+
+---
+
 This document describes the capabilities of the **denden** and its features.
 Keep in mind that **denden**
 is not even close to a fully fledged game engine and should only be used
