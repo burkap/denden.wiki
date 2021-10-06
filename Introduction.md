@@ -1,0 +1,1 @@
+denden currently works on a single thread which means codes run one after the other so please don't shoot yourself in your foot by doing things like infinite loops (or even time consuming loops). 
